@@ -1,0 +1,49 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-86ee56d9ba04e116.js",
+      "static/chunks/fd9d1056-ac47f7b4a1759b90.js",
+      "static/chunks/117-b9f3404ef3e0c20a.js",
+      "static/chunks/main-app-5364e5f3f1781d8a.js",
+      "static/chunks/app/_not-found/page-377c17aebb42e210.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-86ee56d9ba04e116.js",
+      "static/chunks/fd9d1056-ac47f7b4a1759b90.js",
+      "static/chunks/117-b9f3404ef3e0c20a.js",
+      "static/chunks/main-app-5364e5f3f1781d8a.js",
+      "static/css/a3efa4f26e8ca065.css",
+      "static/css/3464e5c915566230.css",
+      "static/chunks/app/layout-b4d8a4cf1aee5911.js"
+    ],
+    "/aikiko/agents/page": [
+      "static/chunks/webpack-86ee56d9ba04e116.js",
+      "static/chunks/fd9d1056-ac47f7b4a1759b90.js",
+      "static/chunks/117-b9f3404ef3e0c20a.js",
+      "static/chunks/main-app-5364e5f3f1781d8a.js",
+      "static/chunks/app/aikiko/agents/page-15585d6067d598e6.js"
+    ],
+    "/aikiko/workflow/page": [
+      "static/chunks/webpack-86ee56d9ba04e116.js",
+      "static/chunks/fd9d1056-ac47f7b4a1759b90.js",
+      "static/chunks/117-b9f3404ef3e0c20a.js",
+      "static/chunks/main-app-5364e5f3f1781d8a.js",
+      "static/chunks/app/aikiko/workflow/page-2f1c2028a7835448.js"
+    ],
+    "/aikiko/page": [
+      "static/chunks/webpack-86ee56d9ba04e116.js",
+      "static/chunks/fd9d1056-ac47f7b4a1759b90.js",
+      "static/chunks/117-b9f3404ef3e0c20a.js",
+      "static/chunks/main-app-5364e5f3f1781d8a.js",
+      "static/chunks/app/aikiko/page-9e869db714a09cc2.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-86ee56d9ba04e116.js",
+      "static/chunks/fd9d1056-ac47f7b4a1759b90.js",
+      "static/chunks/117-b9f3404ef3e0c20a.js",
+      "static/chunks/main-app-5364e5f3f1781d8a.js",
+      "static/chunks/748-59e5132c46984e8d.js",
+      "static/chunks/app/page-108b490103ec26e1.js"
+    ]
+  }
+}
